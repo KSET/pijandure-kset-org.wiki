@@ -1,0 +1,1 @@
+Ovdje će biti stvari za pi stranicu LP
